@@ -16,6 +16,12 @@ export class Transaction {
   @Column()
   total: number;
 
+  @Column({ type: 'varchar', length: 50, nullable: true })
+  coupon: string;
+
+  @Column({ type: 'decimal', nullable: true })
+  discount: number;
+
   @Column({ type: 'timestamp', default: () => 'CURRENT_TIMESTAMP' })
   transactionDate: Date;
 
